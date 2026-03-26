@@ -1,0 +1,5 @@
+-keep class com.meshchat.model.** { *; }
+-keep class com.meshchat.bluetooth.PeerIdentity { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn com.google.errorprone.**

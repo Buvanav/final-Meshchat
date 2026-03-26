@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MeshChat</string>
+    <!--
+        IMPORTANT: Replace the value below with your actual Web Client ID from Firebase Console.
+        Go to: Firebase Console → Your Project → Authentication → Sign-in method → Google → Web SDK configuration → Web client ID
+        It looks like: 123456789-abcdefg.apps.googleusercontent.com
+    -->
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID_HERE</string>
+</resources>

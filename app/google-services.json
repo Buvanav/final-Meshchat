@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "594521097728",
+    "project_id": "habito-eb8db",
+    "storage_bucket": "habito-eb8db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:594521097728:android:d542380550c3302475fae5",
+        "android_client_info": {
+          "package_name": "com.habito"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "594521097728-sv0vhkcn5qrc6t2v6it9bqgt59agogq9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdxC7k-wMV63AFi8JvEBbvSIRtE2RgnJ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "594521097728-sv0vhkcn5qrc6t2v6it9bqgt59agogq9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:594521097728:android:4f715aade2630fb075fae5",
+        "android_client_info": {
+          "package_name": "com.meshchat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "594521097728-t2o238l60b7cb414lcgv3dih6efmrd7a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.meshchat",
+            "certificate_hash": "6f7df72ec055cd83bf77d1be7674bc43cecf441b"
+          }
+        },
+        {
+          "client_id": "594521097728-sv0vhkcn5qrc6t2v6it9bqgt59agogq9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdxC7k-wMV63AFi8JvEBbvSIRtE2RgnJ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "594521097728-sv0vhkcn5qrc6t2v6it9bqgt59agogq9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

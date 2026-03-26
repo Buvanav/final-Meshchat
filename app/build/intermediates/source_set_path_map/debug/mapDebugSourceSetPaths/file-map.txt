@@ -1,0 +1,68 @@
+com.meshchat.app-runtime-release-0 C:\Users\LOKESH\.gradle\caches\8.9\transforms\023cc052271a84c5b08d213e8e66e2d8\transformed\runtime-release\res
+com.meshchat.app-emoji2-1.3.0-1 C:\Users\LOKESH\.gradle\caches\8.9\transforms\0623a9a7ceaf73855b791ed0dc7a6d15\transformed\emoji2-1.3.0\res
+com.meshchat.app-material-icons-core-release-2 C:\Users\LOKESH\.gradle\caches\8.9\transforms\08b271ac3fd3a3d638dc5a87de31fce6\transformed\material-icons-core-release\res
+com.meshchat.app-activity-1.8.1-3 C:\Users\LOKESH\.gradle\caches\8.9\transforms\0bec3ffac87f3e98dea7df31c6a758da\transformed\activity-1.8.1\res
+com.meshchat.app-animation-release-4 C:\Users\LOKESH\.gradle\caches\8.9\transforms\0f0465536262446de6325449a134fcaa\transformed\animation-release\res
+com.meshchat.app-lifecycle-viewmodel-ktx-2.6.2-5 C:\Users\LOKESH\.gradle\caches\8.9\transforms\0fda4f9dc2aa09a363854780423e6806\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+com.meshchat.app-savedstate-ktx-1.2.1-6 C:\Users\LOKESH\.gradle\caches\8.9\transforms\12baf861ff74b5d3fad56f236137cc15\transformed\savedstate-ktx-1.2.1\res
+com.meshchat.app-savedstate-1.2.1-7 C:\Users\LOKESH\.gradle\caches\8.9\transforms\13a0701616573c232dc683256f2d45d9\transformed\savedstate-1.2.1\res
+com.meshchat.app-material-release-8 C:\Users\LOKESH\.gradle\caches\8.9\transforms\1c741e3edac48d61a819000a5158ef95\transformed\material-release\res
+com.meshchat.app-datastore-1.0.0-9 C:\Users\LOKESH\.gradle\caches\8.9\transforms\215c2ff36244f12939358b1f2c9cdf6e\transformed\datastore-1.0.0\res
+com.meshchat.app-appcompat-resources-1.6.1-10 C:\Users\LOKESH\.gradle\caches\8.9\transforms\229eec03d21e5027ee38fd47e91b5124\transformed\appcompat-resources-1.6.1\res
+com.meshchat.app-lifecycle-livedata-core-2.6.2-11 C:\Users\LOKESH\.gradle\caches\8.9\transforms\24f0ee737294ac9c8624fa030e570c78\transformed\lifecycle-livedata-core-2.6.2\res
+com.meshchat.app-coil-base-2.5.0-12 C:\Users\LOKESH\.gradle\caches\8.9\transforms\26213b068bac47efac7e82a0f64b525c\transformed\coil-base-2.5.0\res
+com.meshchat.app-activity-compose-1.8.1-13 C:\Users\LOKESH\.gradle\caches\8.9\transforms\27c9799fcb0742f89f4a5c92db2dfa3d\transformed\activity-compose-1.8.1\res
+com.meshchat.app-ui-tooling-release-14 C:\Users\LOKESH\.gradle\caches\8.9\transforms\2cf934a5c61958272295a812048d5c82\transformed\ui-tooling-release\res
+com.meshchat.app-ui-util-release-15 C:\Users\LOKESH\.gradle\caches\8.9\transforms\397fba3a8e8ccd5f41c8db03d280efc8\transformed\ui-util-release\res
+com.meshchat.app-play-services-basement-18.2.0-16 C:\Users\LOKESH\.gradle\caches\8.9\transforms\40a8db0da5d15d7ed5a5621a85b4a332\transformed\play-services-basement-18.2.0\res
+com.meshchat.app-navigation-runtime-ktx-2.7.5-17 C:\Users\LOKESH\.gradle\caches\8.9\transforms\423e9c2e8149493386b270956ef66479\transformed\navigation-runtime-ktx-2.7.5\res
+com.meshchat.app-ui-tooling-data-release-18 C:\Users\LOKESH\.gradle\caches\8.9\transforms\446d549c307caa5b242caca6c2f27a56\transformed\ui-tooling-data-release\res
+com.meshchat.app-runtime-saveable-release-19 C:\Users\LOKESH\.gradle\caches\8.9\transforms\4eceabea4af9305cf33385b7887d6dca\transformed\runtime-saveable-release\res
+com.meshchat.app-customview-poolingcontainer-1.0.0-20 C:\Users\LOKESH\.gradle\caches\8.9\transforms\59c9a7d92953e43b323e0f7c9eafdc7b\transformed\customview-poolingcontainer-1.0.0\res
+com.meshchat.app-navigation-runtime-2.7.5-21 C:\Users\LOKESH\.gradle\caches\8.9\transforms\5c96e0ef6bd1882ad72ba84ac85675be\transformed\navigation-runtime-2.7.5\res
+com.meshchat.app-ui-text-release-22 C:\Users\LOKESH\.gradle\caches\8.9\transforms\64d74fb066cbb5244db2027c49e02cd8\transformed\ui-text-release\res
+com.meshchat.app-lifecycle-viewmodel-compose-2.6.2-23 C:\Users\LOKESH\.gradle\caches\8.9\transforms\68ea5d431a8dfc8b499409691f9d9505\transformed\lifecycle-viewmodel-compose-2.6.2\res
+com.meshchat.app-lifecycle-livedata-2.6.2-24 C:\Users\LOKESH\.gradle\caches\8.9\transforms\690c816fe227640079031182d8fe0cc4\transformed\lifecycle-livedata-2.6.2\res
+com.meshchat.app-ui-unit-release-25 C:\Users\LOKESH\.gradle\caches\8.9\transforms\69ffb7c8da002f78ef27418fa3e28551\transformed\ui-unit-release\res
+com.meshchat.app-navigation-common-ktx-2.7.5-26 C:\Users\LOKESH\.gradle\caches\8.9\transforms\6bd6607717ff93c948a06151c8ebbb46\transformed\navigation-common-ktx-2.7.5\res
+com.meshchat.app-ui-geometry-release-27 C:\Users\LOKESH\.gradle\caches\8.9\transforms\6d8f79ffd55f969254d51fae1008d212\transformed\ui-geometry-release\res
+com.meshchat.app-ui-release-28 C:\Users\LOKESH\.gradle\caches\8.9\transforms\6e03e2ec6d2c139499c1bc46067102d2\transformed\ui-release\res
+com.meshchat.app-datastore-preferences-1.0.0-29 C:\Users\LOKESH\.gradle\caches\8.9\transforms\71e12d9fea27db6f5c470c3f90788ea5\transformed\datastore-preferences-1.0.0\res
+com.meshchat.app-play-services-base-18.0.1-30 C:\Users\LOKESH\.gradle\caches\8.9\transforms\72354731e568a129e0fbea3738cf0a48\transformed\play-services-base-18.0.1\res
+com.meshchat.app-ui-test-manifest-1.6.7-31 C:\Users\LOKESH\.gradle\caches\8.9\transforms\76529c0a908dc0d6297e210d14ade10d\transformed\ui-test-manifest-1.6.7\res
+com.meshchat.app-lifecycle-runtime-2.6.2-32 C:\Users\LOKESH\.gradle\caches\8.9\transforms\7af9030578209985778ad2999bf39da8\transformed\lifecycle-runtime-2.6.2\res
+com.meshchat.app-foundation-release-33 C:\Users\LOKESH\.gradle\caches\8.9\transforms\7dd8e15501f51c2794dc0a2514c17051\transformed\foundation-release\res
+com.meshchat.app-animation-core-release-34 C:\Users\LOKESH\.gradle\caches\8.9\transforms\84b9304a273947b7b66738d7ce08846d\transformed\animation-core-release\res
+com.meshchat.app-core-1.12.0-35 C:\Users\LOKESH\.gradle\caches\8.9\transforms\8bd9c0b6e03978d9140e723aae85509c\transformed\core-1.12.0\res
+com.meshchat.app-navigation-compose-2.7.5-36 C:\Users\LOKESH\.gradle\caches\8.9\transforms\926cec1a243eadbc1b99ab081299b76f\transformed\navigation-compose-2.7.5\res
+com.meshchat.app-browser-1.4.0-37 C:\Users\LOKESH\.gradle\caches\8.9\transforms\9662810041519f31fd3a1d25c362c4c9\transformed\browser-1.4.0\res
+com.meshchat.app-coordinatorlayout-1.0.0-38 C:\Users\LOKESH\.gradle\caches\8.9\transforms\9b5d760ca4b370c953a39598c16ce698\transformed\coordinatorlayout-1.0.0\res
+com.meshchat.app-material-ripple-release-39 C:\Users\LOKESH\.gradle\caches\8.9\transforms\a0a571b4a6a20bbdf01500168c357983\transformed\material-ripple-release\res
+com.meshchat.app-lifecycle-viewmodel-savedstate-2.6.2-40 C:\Users\LOKESH\.gradle\caches\8.9\transforms\a3fd28de2cc988083e571229cc5ce2f3\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.meshchat.app-ads-adservices-java-1.0.0-beta05-41 C:\Users\LOKESH\.gradle\caches\8.9\transforms\a97d17e611c851a7bf222676b95000d5\transformed\ads-adservices-java-1.0.0-beta05\res
+com.meshchat.app-foundation-layout-release-42 C:\Users\LOKESH\.gradle\caches\8.9\transforms\afba81a3360c5aef47acf672cad10937\transformed\foundation-layout-release\res
+com.meshchat.app-navigation-common-2.7.5-43 C:\Users\LOKESH\.gradle\caches\8.9\transforms\b02f8c86ab2bfcca01431af9427826f4\transformed\navigation-common-2.7.5\res
+com.meshchat.app-core-ktx-1.12.0-44 C:\Users\LOKESH\.gradle\caches\8.9\transforms\b0f50433a59e26df77bd638e08eb9981\transformed\core-ktx-1.12.0\res
+com.meshchat.app-play-services-measurement-api-21.5.0-45 C:\Users\LOKESH\.gradle\caches\8.9\transforms\b1eb60355e5a4ac67bf0cf4408e8a2ff\transformed\play-services-measurement-api-21.5.0\res
+com.meshchat.app-activity-ktx-1.8.1-46 C:\Users\LOKESH\.gradle\caches\8.9\transforms\b9086b41d8ccc0bd889cf7099b2fffa3\transformed\activity-ktx-1.8.1\res
+com.meshchat.app-material3-release-47 C:\Users\LOKESH\.gradle\caches\8.9\transforms\c5305ae38ea6585c3e62238e1f81ecd4\transformed\material3-release\res
+com.meshchat.app-ui-tooling-preview-release-48 C:\Users\LOKESH\.gradle\caches\8.9\transforms\cbd39fdf771bb61879c6c9ae60479144\transformed\ui-tooling-preview-release\res
+com.meshchat.app-annotation-experimental-1.4.0-49 C:\Users\LOKESH\.gradle\caches\8.9\transforms\cc393f4d58b8df72ddc1194a1992455c\transformed\annotation-experimental-1.4.0\res
+com.meshchat.app-material-icons-extended-release-50 C:\Users\LOKESH\.gradle\caches\8.9\transforms\cd455361fc9c3578b3037a89b053239c\transformed\material-icons-extended-release\res
+com.meshchat.app-lifecycle-process-2.6.2-51 C:\Users\LOKESH\.gradle\caches\8.9\transforms\ceec472b1e08dbe6797400e7b9aed5c9\transformed\lifecycle-process-2.6.2\res
+com.meshchat.app-ads-adservices-1.0.0-beta05-52 C:\Users\LOKESH\.gradle\caches\8.9\transforms\d555582f39369569094e844d2f94abd5\transformed\ads-adservices-1.0.0-beta05\res
+com.meshchat.app-profileinstaller-1.3.1-53 C:\Users\LOKESH\.gradle\caches\8.9\transforms\d5c8f35a5c3712491a423d8c54d239c7\transformed\profileinstaller-1.3.1\res
+com.meshchat.app-ui-graphics-release-54 C:\Users\LOKESH\.gradle\caches\8.9\transforms\d7c138f9e108461323adedee2af36228\transformed\ui-graphics-release\res
+com.meshchat.app-lifecycle-viewmodel-2.6.2-55 C:\Users\LOKESH\.gradle\caches\8.9\transforms\e75ced3c7dc6b8cc6fb2c5c67df50699\transformed\lifecycle-viewmodel-2.6.2\res
+com.meshchat.app-startup-runtime-1.1.1-56 C:\Users\LOKESH\.gradle\caches\8.9\transforms\e7af90a981cf482e26e982767854d491\transformed\startup-runtime-1.1.1\res
+com.meshchat.app-play-services-auth-20.7.0-57 C:\Users\LOKESH\.gradle\caches\8.9\transforms\eecfd10c590e806d6cc1147aa6b064b8\transformed\play-services-auth-20.7.0\res
+com.meshchat.app-lifecycle-runtime-ktx-2.6.2-58 C:\Users\LOKESH\.gradle\caches\8.9\transforms\f434489478a4172babf27bbef15cbe22\transformed\lifecycle-runtime-ktx-2.6.2\res
+com.meshchat.app-core-runtime-2.2.0-59 C:\Users\LOKESH\.gradle\caches\8.9\transforms\f5c8091c235df0fb8a4765cd778f2f0d\transformed\core-runtime-2.2.0\res
+com.meshchat.app-firebase-common-20.4.2-60 C:\Users\LOKESH\.gradle\caches\8.9\transforms\f7cb5ef7b996e89d2e20b308df2a61c1\transformed\firebase-common-20.4.2\res
+com.meshchat.app-res-61 E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\build\generated\res\processDebugGoogleServices
+com.meshchat.app-resValues-62 E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\build\generated\res\resValues\debug
+com.meshchat.app-packageDebugResources-63 E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.meshchat.app-packageDebugResources-64 E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.meshchat.app-debug-65 E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.meshchat.app-debug-66 E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\debug\res
+com.meshchat.app-main-67 E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\res

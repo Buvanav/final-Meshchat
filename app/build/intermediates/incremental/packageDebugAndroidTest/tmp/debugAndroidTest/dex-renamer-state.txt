@@ -1,0 +1,4 @@
+#Fri Mar 27 03:42:38 IST 2026
+base.0=E\:\\user\\Downloads\\MeshChat_fixed  new(1)\\MeshChat\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex
