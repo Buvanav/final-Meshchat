@@ -32,6 +32,13 @@ class RelayEngine(
     private val _chatMessages = MutableStateFlow<List<ChatMessage>>(emptyList())
     val chatMessages: StateFlow<List<ChatMessage>> = _chatMessages
 
+    fun setMessages(messages: List<ChatMessage>) {
+        _chatMessages.value = messages
+    }
+
+    private val _incomingMessages = kotlinx.coroutines.flow.MutableSharedFlow<ChatMessage>(extraBufferCapacity = 1)
+    val incomingMessages: kotlinx.coroutines.flow.SharedFlow<ChatMessage> = _incomingMessages
+
     // ─── Inbound ─────────────────────────────────────────────────────────────
 
     fun onMessageReceived(msg: MeshMessage) {
@@ -105,6 +112,7 @@ class RelayEngine(
             current.add(chat)
             current.sortBy { it.timestamp }
             _chatMessages.value = current
+            _incomingMessages.tryEmit(chat)
         }
     }
 

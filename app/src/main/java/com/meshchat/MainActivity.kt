@@ -31,6 +31,9 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
+        // Create notification channel for API 26+
+        com.meshchat.util.NotificationHelper.createNotificationChannel(this)
+
         // Init E2E keys on startup
         viewModel.initKeys()
 

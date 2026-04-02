@@ -1,5 +1,6 @@
 package com.meshchat.mesh
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.util.Log
 import androidx.lifecycle.ViewModel
@@ -7,8 +8,8 @@ import androidx.lifecycle.viewModelScope
 import com.meshchat.bluetooth.*
 import com.meshchat.crypto.E2EEncryption
 import com.meshchat.model.MeshPeer
+import kotlinx.coroutines.*
 import kotlinx.coroutines.flow.*
-import kotlinx.coroutines.launch
 import org.json.JSONObject
 import java.security.KeyPair
 
@@ -54,6 +55,16 @@ class MeshViewModel : ViewModel() {
 
     val chatMessages get() = relayEngine?.chatMessages ?: MutableStateFlow(emptyList())
 
+    // ── Location Tracking ─────────────────────────────────────────────────
+    private val _isSharingLocation = MutableStateFlow(false)
+    val isSharingLocation: StateFlow<Boolean> = _isSharingLocation
+
+    private val _myLocation = MutableStateFlow<Pair<Double, Double>?>(null)
+    val myLocation: StateFlow<Pair<Double, Double>?> = _myLocation
+
+    private var locationJob: Job? = null
+    private var locationListener: android.location.LocationListener? = null
+
     // ── Init ──────────────────────────────────────────────────────────────
 
     fun initKeys() {
@@ -85,6 +96,10 @@ class MeshViewModel : ViewModel() {
             getPeerName = { peerId -> _peers.value.firstOrNull { it.userId == peerId }?.displayName },
             getClientManager = { clientManager }
         )
+
+        // Load history
+        val history = com.meshchat.util.ChatPersistence.loadMessages(context)
+        relayEngine?.setMessages(history)
 
         clientManager = GattClientManager(
             context = context,
@@ -134,10 +149,37 @@ class MeshViewModel : ViewModel() {
         gattServer?.start()
         advertiser?.start()
         scanner?.start()
+
+        // Try to get an initial location fix immediately
+        refreshLastKnownLocation(context)
+        
+        viewModelScope.launch {
+            relayEngine?.incomingMessages?.collect { msg ->
+                if (!msg.isOwn) {
+                    if (msg.body.startsWith(com.meshchat.bluetooth.BleConstants.SOS_PREFIX)) {
+                        com.meshchat.util.NotificationHelper.showSosNotification(context, msg.senderName)
+                    } else {
+                        com.meshchat.util.NotificationHelper.showNotification(context, msg.senderName, msg.body)
+                    }
+                }
+            }
+        }
+
+        // Auto-save messages to backup
+        viewModelScope.launch(Dispatchers.IO) {
+            relayEngine?.chatMessages?.collect { messages ->
+                com.meshchat.util.ChatPersistence.saveMessages(context, messages)
+            }
+        }
+        
         Log.d(TAG, "Mesh started for $uid")
     }
 
     fun stopMesh() {
+        _isSharingLocation.value = false
+        locationJob?.cancel()
+        locationListener = null
+        
         advertiser?.stop()
         scanner?.stop()
         gattServer?.stop()
@@ -169,6 +211,110 @@ class MeshViewModel : ViewModel() {
 
     fun setRecipient(peer: MeshPeer?) {
         _selectedRecipient.value = peer
+    }
+
+    fun clearChat(context: Context) {
+        com.meshchat.util.ChatPersistence.clearMessages(context)
+        relayEngine?.setMessages(emptyList())
+        Log.d(TAG, "Chat history cleared")
+    }
+
+    // ── Location Broadcasting ─────────────────────────────────────────────
+
+    fun broadcastLocation(lat: Double, lon: Double) {
+        val uid = _userId.value ?: return
+        val name = _displayName.value ?: return
+
+        relayEngine?.sendMessage(
+            senderName = name,
+            myUserId = uid,
+            myPublicKeyB64 = myPublicKeyB64,
+            body = "##LOC:$lat,$lon##",
+            recipientId = null,
+            recipientPublicKeyB64 = null
+        )
+    }
+
+    @SuppressLint("MissingPermission")
+    fun refreshLastKnownLocation(context: Context) {
+        val locManager = context.getSystemService(Context.LOCATION_SERVICE) as android.location.LocationManager
+        try {
+            val lastLoc = locManager.getLastKnownLocation(android.location.LocationManager.GPS_PROVIDER)
+                ?: locManager.getLastKnownLocation(android.location.LocationManager.NETWORK_PROVIDER)
+                ?: locManager.getLastKnownLocation(android.location.LocationManager.PASSIVE_PROVIDER)
+            if (lastLoc != null) {
+                _myLocation.value = Pair(lastLoc.latitude, lastLoc.longitude)
+            }
+        } catch (e: SecurityException) {
+            Log.e(TAG, "Missing location permissions", e)
+        } catch (e: Exception) {
+            Log.e(TAG, "Location error", e)
+        }
+    }
+
+    @SuppressLint("MissingPermission")
+    fun toggleLocationSharing(context: Context) {
+        val locManager = context.getSystemService(Context.LOCATION_SERVICE) as android.location.LocationManager
+
+        if (_isSharingLocation.value) {
+            _isSharingLocation.value = false
+            locationJob?.cancel()
+            locationListener?.let { locManager.removeUpdates(it) }
+            return
+        }
+
+        // Try to refresh before starting
+        refreshLastKnownLocation(context)
+
+        _isSharingLocation.value = true
+        var hasBroadcastedFirstLocation = false
+        
+        locationListener = android.location.LocationListener { loc ->
+            _myLocation.value = Pair(loc.latitude, loc.longitude)
+            if (!hasBroadcastedFirstLocation) {
+                hasBroadcastedFirstLocation = true
+                broadcastLocation(loc.latitude, loc.longitude)
+            }
+        }
+
+        try {
+            // Listen to everything
+            val providers = locManager.getProviders(true)
+            for (provider in providers) {
+                locManager.requestLocationUpdates(
+                    provider, 
+                    10000L, 0f, 
+                    locationListener!!
+                )
+            }
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to request location updates", e)
+        }
+
+        locationJob = viewModelScope.launch(Dispatchers.IO) {
+            while (isActive && _isSharingLocation.value) {
+                val loc = _myLocation.value
+                if (loc != null) {
+                    hasBroadcastedFirstLocation = true
+                    broadcastLocation(loc.first, loc.second)
+                } else {
+                    try {
+                        val lastLoc = locManager.getLastKnownLocation(android.location.LocationManager.GPS_PROVIDER)
+                            ?: locManager.getLastKnownLocation(android.location.LocationManager.NETWORK_PROVIDER)
+                        if (lastLoc != null) {
+                            hasBroadcastedFirstLocation = true
+                            _myLocation.value = Pair(lastLoc.latitude, lastLoc.longitude)
+                            broadcastLocation(lastLoc.latitude, lastLoc.longitude)
+                        }
+                    } catch (e: SecurityException) {
+                        Log.e(TAG, "Missing location permissions", e)
+                    } catch (e: Exception) {
+                        Log.e(TAG, "Location error", e)
+                    }
+                }
+                delay(30_000)
+            }
+        }
     }
 
     // ── Helpers ───────────────────────────────────────────────────────────

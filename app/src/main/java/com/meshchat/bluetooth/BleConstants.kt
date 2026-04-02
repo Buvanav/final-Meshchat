@@ -29,4 +29,7 @@ object BleConstants {
 
     /** Connection attempt timeout ms */
     const val CONNECT_TIMEOUT_MS = 8_000L
+
+    /** SOS Message identification */
+    const val SOS_PREFIX = "##SOS##"
 }

@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:2:1-45:12
-INJECTED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:2:1-45:12
-INJECTED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:2:1-45:12
-INJECTED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:2:1-45:12
+ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:2:1-47:12
+INJECTED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:2:1-47:12
+INJECTED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:2:1-47:12
+INJECTED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:2:1-47:12
 MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\eecfd10c590e806d6cc1147aa6b064b8\transformed\play-services-auth-20.7.0\AndroidManifest.xml:17:1-40:12
 MERGED from [com.google.firebase:firebase-auth-ktx:22.3.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\5ff923690d17baf97cce4840207defdf\transformed\firebase-auth-ktx-22.3.0\AndroidManifest.xml:2:1-17:12
 MERGED from [com.google.firebase:firebase-auth:22.3.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\8ca0efe038aa87157dde85c8a40f4189\transformed\firebase-auth-22.3.0\AndroidManifest.xml:17:1-75:12
@@ -150,16 +150,24 @@ uses-permission#android.permission.BLUETOOTH_ADVERTISE
 ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:10:5-78
 	android:name
 		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:10:22-75
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:11:5-77
+	android:name
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:11:22-74
 uses-permission#android.permission.ACCESS_FINE_LOCATION
-ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:13:5-79
+ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:14:5-79
 	android:name
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:13:22-76
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:14:22-76
 uses-permission#android.permission.ACCESS_COARSE_LOCATION
-ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:14:5-81
+ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:15:5-81
 	android:name
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:14:22-78
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:15:22-78
+uses-permission#android.permission.ACCESS_BACKGROUND_LOCATION
+ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:16:5-85
+	android:name
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:16:22-82
 uses-permission#android.permission.INTERNET
-ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:17:5-67
+ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:19:5-67
 MERGED from [com.google.firebase:firebase-auth:22.3.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\8ca0efe038aa87157dde85c8a40f4189\transformed\firebase-auth-22.3.0\AndroidManifest.xml:25:5-67
 MERGED from [com.google.firebase:firebase-auth:22.3.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\8ca0efe038aa87157dde85c8a40f4189\transformed\firebase-auth-22.3.0\AndroidManifest.xml:25:5-67
 MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\b1eb60355e5a4ac67bf0cf4408e8a2ff\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:22:5-67
@@ -175,9 +183,9 @@ MERGED from [com.google.android.recaptcha:recaptcha:18.1.2] C:\Users\LOKESH\.gra
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\4b367a71b5998df61a5540ace99447a6\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:23:5-67
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\4b367a71b5998df61a5540ace99447a6\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:23:5-67
 	android:name
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:17:22-64
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:19:22-64
 uses-permission#android.permission.ACCESS_NETWORK_STATE
-ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:18:5-79
+ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:20:5-79
 MERGED from [com.google.firebase:firebase-auth:22.3.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\8ca0efe038aa87157dde85c8a40f4189\transformed\firebase-auth-22.3.0\AndroidManifest.xml:26:5-79
 MERGED from [com.google.firebase:firebase-auth:22.3.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\8ca0efe038aa87157dde85c8a40f4189\transformed\firebase-auth-22.3.0\AndroidManifest.xml:26:5-79
 MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\b1eb60355e5a4ac67bf0cf4408e8a2ff\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:23:5-79
@@ -193,16 +201,16 @@ MERGED from [com.google.android.recaptcha:recaptcha:18.1.2] C:\Users\LOKESH\.gra
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\4b367a71b5998df61a5540ace99447a6\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:24:5-79
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\4b367a71b5998df61a5540ace99447a6\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:24:5-79
 	android:name
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:18:22-76
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:20:22-76
 uses-feature#android.hardware.bluetooth_le
-ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:21:5-90
+ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:23:5-90
 	android:required
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:21:64-87
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:23:64-87
 	android:name
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:21:19-63
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:23:19-63
 application
-ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:23:5-43:19
-INJECTED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:23:5-43:19
+ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:25:5-45:19
+INJECTED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:25:5-45:19
 MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\eecfd10c590e806d6cc1147aa6b064b8\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
 MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\eecfd10c590e806d6cc1147aa6b064b8\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
 MERGED from [com.google.firebase:firebase-auth-ktx:22.3.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\5ff923690d17baf97cce4840207defdf\transformed\firebase-auth-ktx-22.3.0\AndroidManifest.xml:7:5-15:19
@@ -272,39 +280,39 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\LOKESH\.gradle\cac
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.12.0] C:\Users\LOKESH\.gradle\caches\8.9\transforms\8bd9c0b6e03978d9140e723aae85509c\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:28:9-35
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:30:9-35
 	android:label
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:26:9-41
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:28:9-41
 	android:roundIcon
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:27:9-54
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:29:9-54
 	android:icon
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:25:9-43
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:27:9-43
 	android:allowBackup
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:24:9-35
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:26:9-35
 	android:theme
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:29:9-46
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:31:9-46
 	android:usesCleartextTraffic
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:30:9-45
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:32:9-45
 activity#com.meshchat.MainActivity
-ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:32:9-41:20
+ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:34:9-43:20
 	android:windowSoftInputMode
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:36:13-55
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:38:13-55
 	android:exported
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:34:13-36
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:36:13-36
 	android:theme
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:35:13-50
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:37:13-50
 	android:name
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:33:13-41
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:35:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:37:13-40:29
+ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:39:13-42:29
 action#android.intent.action.MAIN
-ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:38:17-69
+ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:40:17-69
 	android:name
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:38:25-66
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:40:25-66
 category#android.intent.category.LAUNCHER
-ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:39:17-77
+ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:41:17-77
 	android:name
-		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:39:27-74
+		ADDED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml:41:27-74
 uses-sdk
 INJECTED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from E:\user\Downloads\MeshChat_fixed  new(1)\MeshChat\app\src\main\AndroidManifest.xml
